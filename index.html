@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>О студенте - КР 2</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background-color: #f8f9fa;
+      }
+      .avatar {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 3px solid #0d6efd;
+      }
+      .card {
+        border-radius: 15px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img
+            src="img/besik.jpeg"
+            alt="Логотип"
+            width="30"
+            height="30"
+            class="d-inline-block align-text-top rounded-circle me-2"
+          />
+          Сайт студента
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">О студенте</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="works.html">Мои работы</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="shop.html">Галерея</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="form.html">Форма</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container mt-5">
+      <h1 class="text-center mb-4" id="top">Информация о студенте</h1>
+
+      <div class="text-center mb-4">
+        <a href="#section1" class="btn btn-outline-primary"
+          >Раздел 1 (Студент)</a
+        >
+        <a href="#section2" class="btn btn-outline-primary"
+          >Раздел 2 (Персонал)</a
+        >
+        <a href="#top" class="btn btn-secondary">К началу</a>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <!-- РАЗДЕЛ 1 -->
+          <div id="section1" class="card mb-4 text-center p-4">
+            <img
+              id="student-photo"
+              src=""
+              class="avatar mx-auto mb-3"
+              alt="Фото студента"
+            />
+            <h3 id="student-name"></h3>
+            <p>Email: <a id="student-email" href=""></a></p>
+            <p>
+              <strong>Образовательная программа: </strong>
+              <a id="program-title" href="" target="_blank"></a>
+            </p>
+            <p class="mt-3 text-muted">
+              Программа «Аналитика в экономике» готовит специалистов в области
+              обработки больших данных, экономического моделирования и
+              бизнес-аналитики. Студенты изучают Python, SQL, машинное обучение
+              и статистику.
+            </p>
+            <div>
+              <a href="#top" class="btn btn-sm btn-outline-secondary mt-2"
+                >К началу</a
+              >
+            </div>
+          </div>
+
+          <!-- РАЗДЕЛ 2 -->
+          <div id="section2" class="row mb-4">
+            <div class="col-md-6 mb-3">
+              <div class="card h-100 text-center p-3">
+                <h5 class="card-title">Руководитель программы</h5>
+                <img
+                  id="supervisor-photo"
+                  src=""
+                  class="avatar mx-auto my-2"
+                  alt="Фото"
+                />
+                <h6 id="supervisor-name"></h6>
+                <p class="small">
+                  Email: <a id="supervisor-email" href=""></a>
+                </p>
+                <a
+                  id="supervisor-url"
+                  href=""
+                  target="_blank"
+                  class="btn btn-sm btn-outline-primary"
+                  >Страница на сайте</a
+                >
+              </div>
+            </div>
+            <div class="col-md-6 mb-3">
+              <div class="card h-100 text-center p-3">
+                <h5 class="card-title">Менеджер программы</h5>
+                <img
+                  id="manager-photo"
+                  src=""
+                  class="avatar mx-auto my-2"
+                  alt="Фото"
+                />
+                <h6 id="manager-name"></h6>
+                <p class="small">Email: <a id="manager-email" href=""></a></p>
+                <a
+                  id="manager-url"
+                  href=""
+                  target="_blank"
+                  class="btn btn-sm btn-outline-primary"
+                  >Страница на сайте</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- ССЫЛКИ НА РАБОТЫ (ИСПРАВЛЕНО) -->
+          <div class="text-center mb-5">
+            <a href="#top" class="btn btn-secondary me-2 mb-3">К началу</a>
+            <hr />
+            <h4 class="mt-4 mb-3">Мои контрольные работы:</h4>
+            <a
+              href="https://glinchic.github.io/my-site/"
+              target="_blank"
+              class="btn btn-primary btn-lg me-2"
+            >
+              Открыть КР 1 (HTML)
+            </a>
+            <a href="index.html" class="btn btn-success btn-lg">
+              Перейти на главную КР 2
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script>
+      document.getElementById("student-photo").src = siteData.student.photo;
+      document.getElementById("student-name").textContent =
+        siteData.student.name;
+      document.getElementById("student-email").href =
+        "mailto:" + siteData.student.email;
+      document.getElementById("student-email").textContent =
+        siteData.student.email;
+      document.getElementById("program-title").href = siteData.program.url;
+      document.getElementById("program-title").textContent =
+        siteData.program.title;
+      document.getElementById("supervisor-photo").src =
+        siteData.supervisor.photo;
+      document.getElementById("supervisor-name").textContent =
+        siteData.supervisor.name;
+      document.getElementById("supervisor-email").href =
+        "mailto:" + siteData.supervisor.email;
+      document.getElementById("supervisor-email").textContent =
+        siteData.supervisor.email;
+      document.getElementById("supervisor-url").href = siteData.supervisor.url;
+      document.getElementById("manager-photo").src = siteData.manager.photo;
+      document.getElementById("manager-name").textContent =
+        siteData.manager.name;
+      document.getElementById("manager-email").href =
+        "mailto:" + siteData.manager.email;
+      document.getElementById("manager-email").textContent =
+        siteData.manager.email;
+      document.getElementById("manager-url").href = siteData.manager.url;
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
