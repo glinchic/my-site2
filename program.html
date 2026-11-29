@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Я и моя образовательная программа</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header><h5>Сайт студента: Глинина Алена</h5></header>
+      <nav>
+        <ul>
+          <li><a href="./index.html">Первая страница</a></li>
+          <li><a href="./form.html">Форма</a></li>
+          <li><a href="./shop.html">Фото</a></li>
+          <li>
+            <a class="active" href="./program.html"
+              >Я и моя образовательная программа</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <main>
+        <div id="top_of_page"></div>
+        <h4 style="text-align: center; margin-bottom: 20px">
+          Моя образовательная программа
+        </h4>
+
+        <div
+          id="section_1"
+          class="card"
+          style="margin-bottom: 30px; text-align: center"
+        >
+          <img id="student-photo" class="avatar" src="" alt="Фото студента" />
+          <h3 id="student-name" style="color: #5d4037; margin: 10px 0"></h3>
+          <p>
+            Email:
+            <a
+              id="student-email"
+              href=""
+              style="color: #c48b9f; text-decoration: none"
+            ></a>
+          </p>
+          <p>
+            <strong>Программа: </strong
+            ><a
+              id="program-title"
+              href=""
+              target="_blank"
+              style="color: #c48b9f; text-decoration: none"
+            ></a>
+          </p>
+
+          <!-- ССЫЛКИ НА ГИТХАБ (КР 1 и КР 2) -->
+          <div style="margin-top: 20px">
+            <a
+              href="https://github.com/glinchic/my-site"
+              target="_blank"
+              class="btn"
+              >Открыть КР 1 (GitHub)</a
+            >
+            <a
+              href="https://github.com/glinchic/my-site2"
+              target="_blank"
+              class="btn"
+              >Открыть КР 2 (GitHub)</a
+            >
+          </div>
+        </div>
+
+        <div
+          style="
+            background: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #e0d0c1;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+          "
+        >
+          <h4 style="color: #5d4037; margin-top: 0; text-align: center">
+            Описание образовательной программы
+          </h4>
+          <p>
+            Программа «Аналитика в экономике» направлена на подготовку
+            специалистов, способных решать широкий спектр задач в различных
+            отраслях реального сектора экономики, включая Финтех и ИТ-компании,
+            научно-инженерные подразделения госкорпораций, консалтинговые и
+            аналитические центры.
+          </p>
+          <p>
+            Студенты получают глубокие знания в области экономического
+            моделирования процессов и систем различного назначения, технологий
+            создания и сопровождения интеллектуальных информационных систем, а
+            также методов анализа больших данных и искусственного интеллекта.
+          </p>
+          <p>
+            Специализированные курсы охватывают методы программирования на
+            Python, SQL, машинное обучение, статистику, эконометрику и решение
+            оптимизационных задач.
+          </p>
+          <p style="text-align: center; margin-top: 20px">
+            <a id="program-url" class="btn" href="" target="_blank"
+              >Ссылка на страницу программы на сайте ВШЭ</a
+            >
+          </p>
+        </div>
+
+        <div id="section_2">
+          <h5 class="text-center mb-4">Основные участники программы</h5>
+          <div class="card-grid">
+            <div class="card">
+              <h5>Руководитель</h5>
+              <img id="supervisor-photo" class="avatar" src="" alt="Фото" />
+              <h6 id="supervisor-name"></h6>
+              <p>Email: <a id="supervisor-email" href=""></a></p>
+              <a id="supervisor-url" class="btn" href="" target="_blank"
+                >Страница</a
+              >
+            </div>
+            <div class="card">
+              <h5>Менеджер</h5>
+              <img id="manager-photo" class="avatar" src="" alt="Фото" />
+              <h6 id="manager-name"></h6>
+              <p>Email: <a id="manager-email" href=""></a></p>
+              <a id="manager-url" class="btn" href="" target="_blank"
+                >Страница</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px">
+          <a href="#top_of_page" class="btn">⬆️ К началу страницы</a>
+        </div>
+      </main>
+      <footer><p>© 2026 Сайт студента. Все права защищены.</p></footer>
+    </div>
+    <script src="./js/program.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        fetch("./data/program.json")
+          .then((response) => response.json())
+          .then((data) => {
+            const urlLink = document.getElementById("program-url");
+            urlLink.href = data.program.url;
+          });
+      });
+    </script>
+  </body>
+</html>

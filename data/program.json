@@ -1,0 +1,23 @@
+{
+  "student": {
+    "name": "Глинина Алена",
+    "email": "aligglinina@edu.hse.ru",
+    "photo": "images/glinina.jpeg"
+  },
+  "program": {
+    "title": "Аналитика в экономике",
+    "url": "https://spb.hse.ru/ba/economicdata/"
+  },
+  "manager": {
+    "name": "Александрова Оксана Владимировна",
+    "email": "oaleksandrova@hse.ru",
+    "photo": "images/alexandrova.jpeg",
+    "url": "https://www.hse.ru/org/persons/95632352"
+  },
+  "supervisor": {
+    "name": "Алексеева Татьяна Анатольевна",
+    "email": "talekseeva@hse.ru",
+    "photo": "images/alekseeva.jpeg",
+    "url": "https://www.hse.ru/org/persons/38335757/"
+  }
+}

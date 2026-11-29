@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Бесик на подоконнике",
+    "text": "Любит спать на окне.",
+    "img": "images/besik_na_podokon.jpeg"
+  },
+  {
+    "title": "Бесик думает",
+    "text": "Задумчивый.",
+    "img": "images/besik.jpeg"
+  },
+  {
+    "title": "Маленький Бесик",
+    "text": "Родился 9 мая.",
+    "img": "images/besik_mal.jpeg"
+  },
+  {
+    "title": "Бесик на руках",
+    "text": "Самый ласковый.",
+    "img": "images/besik_na_rukah.jpeg"
+  },
+  {
+    "title": "Бесик в пакете",
+    "text": "Золотое яблоко.",
+    "img": "images/besik_v_pakete.jpeg"
+  },
+  {
+    "title": "Бесик спит",
+    "text": "Рядом с хозяйкой.",
+    "img": "images/besik_spit.jpeg"
+  }
+]
